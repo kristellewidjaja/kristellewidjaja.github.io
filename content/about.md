@@ -1,0 +1,5 @@
+Hi, I’m Kristelle. I study computer science at UIUC with a minor in statistics, and my focus so far has been on software development and applied AI.
+
+As an AI research intern at USC’s Information Sciences Institute, I built an AI agent for SPHERE, their cybersecurity testbed. Instead of reading through documentation to get started, researchers can describe the experiment they want in natural language, and the agent turns it into a validated setup and runs it. We recently submitted a research paper on the work, and this semester I’m extending the agent so it can reproduce other researchers’ experiments. Before SPHERE, I built FinGuru, a financial literacy app with an AI chatbot that has helps teenagers build financial knowledge.
+
+On campus, I serve as co-director of Team Tech in the Society of Women Engineers, where I lead students across different engineering disciplines on a project set by our corporate sponsor. I also try to give back with what I’ve learned, so I founded SheCanCode, a program where I teach middle school girls how to code.

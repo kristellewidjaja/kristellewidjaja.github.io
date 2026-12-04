@@ -1,0 +1,64 @@
+{
+  "name": "Kristelle Widjaja",
+  "email": "kwidj@illinois.edu",
+  "github": "https://github.com/kristellewidjaja",
+  "linkedin": "https://www.linkedin.com/in/kristelle-widjaja/",
+  "site_title": "Kristelle Widjaja — Software & Applied AI",
+  "site_description": "CS + Statistics student at UIUC building applied AI systems: multi agent frameworks, computer vision, and RAG apps.",
+  "tagline": "CS @ UIUC · Statistics minor · software + applied AI",
+
+  "currently": [
+    "Extending the SPHERE agents to reproduce other researchers’ experiments, making cybersecurity research easier to validate and build on.",
+    "Co-directing Team Tech in SWE Illinois, leading students across engineering disciplines on a corporate-sponsored project."
+  ],
+
+  "highlights": [
+    {
+      "file": "langchain.diff",
+      "title": "LangChain contributor",
+      "text": "Merged fix to the Chroma vectorstore, recognized in LangChain's first anniversary article.",
+      "links": [
+        { "text": "view PR", "url": "https://github.com/langchain-ai/langchain/pull/8267" },
+        { "text": "read article", "url": "https://www.langchain.com/blog/langchains-first-birthday" }
+      ]
+    },
+    {
+      "file": "finguru.award",
+      "title": "2nd Place, Congressional App Challenge",
+      "text": "Awarded in 2024 for FinGuru, a financial literacy app for teens.",
+      "links": []
+    },
+    {
+      "file": "ncwit.award",
+      "title": "NCWIT Honorable Mention",
+      "text": "National Honorable Mention for Aspirations in Computing, 2025.",
+      "links": [
+        { "text": "read article", "url": "https://www.aspirations.org/news/award-programs/ncwit-announces-2025-national-aic-high-school-award-recipients#h_7415725062242371" }
+      ]
+    }
+  ],
+
+  "education": {
+    "school": "University of Illinois Urbana-Champaign",
+    "degree": "B.S. in Computer Science, Statistics minor",
+    "honors": "James Scholar, CS STARS Research Scholar",
+    "coursework": [
+      "Machine Learning",
+      "Methods of Applied Statistics",
+      "Natural Language Processing",
+      "Algorithms & Models of Computation",
+      "Data Structures",
+      "Computer Architecture",
+      "Probability & Statistics",
+      "Statistical Analysis"
+    ]
+  },
+
+  "tech_stack": [
+    { "label": "languages", "items": ["Python", "C++", "Java", "JavaScript/TypeScript", "SQL", "HTML/CSS"] },
+    { "label": "frameworks & tools", "items": ["React", "Node.js", "FastAPI", "Spring Boot", "Git", "Docker", "Terraform", "PostgreSQL", "MySQL"] },
+    { "label": "ai/ml & cloud", "items": ["AWS (Lambda, S3, DynamoDB, API Gateway, Bedrock)", "Strands Agents SDK", "MCP", "RAG", "OpenAI APIs", "PyTorch", "FAISS", "NumPy", "Pandas", "scikit-learn"] }
+  ],
+
+  "certs": "AWS Cloud Practitioner · Machine Learning Specialization (DeepLearning.AI, Stanford)"
+}

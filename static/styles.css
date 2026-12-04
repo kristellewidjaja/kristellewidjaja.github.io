@@ -288,3 +288,8 @@ main.container { min-height: 70vh; padding-top: 2.5rem; }
   .cursor-block { animation: none; }
   .js .fm-line.pending, .js .post-body-wrap.pending { opacity: 1; }
 }
+
+/* bio paragraphs on the home page */
+.about p + p { margin-top: 1.625rem; }
+.about a { color: var(--primary); text-decoration: underline; text-underline-offset: 3px; }
+.prose-post hr { border: 0; border-top: 1px solid var(--border); margin: 2em 0; }

@@ -1,0 +1,98 @@
+{
+  "sections": [
+    {
+      "id": "research",
+      "title": "research",
+      "roles": [
+        {
+          "title": "AI Research Intern (REU)",
+          "org": "USC Information Sciences Institute, Los Angeles",
+          "with": "Dr. Alexey Tregubov",
+          "dates": "May 2026 – present",
+          "bullets": [
+            "Architecting a multi agent CLI framework in Python on the SPHERE cybersecurity testbed that automates experiment deployment from natural language and cuts setup time by 2 to 6 times",
+            "Implementing 27 tools that cover the deployment lifecycle, container management, and knowledge base retrieval, with input validation and security guardrails",
+            "Building automated evaluation across 60 deployment topologies and a 50 prompt adversarial safety suite, and coauthoring a CSET '26 paper on the findings"
+          ],
+          "links": [
+            { "text": "USC ISI REU program", "url": "https://reu.isi.edu/about/index.html" }
+          ]
+        },
+        {
+          "title": "Undergraduate Computer Vision Researcher",
+          "org": "UIUC, Champaign",
+          "with": "Professor Daniel Kang",
+          "dates": "Jan 2026 – present",
+          "bullets": [
+            "Developing a PyTorch pipeline for automated sports video analysis that answers natural language queries over long footage",
+            "Integrating object detection, tracking, segmentation, and jersey number recognition with RF-DETR, SAM2, and SmolVLM2"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "industry",
+      "roles": [
+        {
+          "title": "Software Engineer Intern",
+          "org": "Impekable, San Francisco",
+          "dates": "May 2025 – Aug 2025",
+          "bullets": [
+            "Owned development of a RAG chatbot that matches clients with consulting agencies by project requirements, budget, and work style",
+            "Built a Python backend microservice with OpenAI APIs and refined the matching logic through client demos",
+            "Built the data pipeline by scraping 500+ agency profiles and implementing FAISS vector search"
+          ],
+          "links": []
+        }
+      ]
+    },
+    {
+      "id": "leadership",
+      "title": "leadership and teaching",
+      "roles": [
+        {
+          "title": "Team Tech Co-Director",
+          "org": "Society of Women Engineers at UIUC",
+          "dates": "May 2026 – present",
+          "bullets": [
+            "Leads a 50+ member program, manages subteam leads, and drives industry sponsor outreach",
+            "Oversees a year long multidisciplinary engineering project from scoping through final presentation"
+          ],
+          "links": [
+            { "text": "SWE Illinois Team Tech", "url": "https://sites.swe.org/illinoisurbana-champaignuniversityof/team-tech/" },
+            { "text": "Team Tech projects · Co-Director & previous Subteam Lead", "url": "/experience/team-tech/" }
+          ]
+        },
+        {
+          "title": "Founder and Lead Instructor",
+          "org": "SheCanCode, Chicago",
+          "dates": "Apr 2024 – present",
+          "bullets": [
+            "Designed a 12 week Python curriculum with data science and ML capstones for 50+ middle school girls",
+            "85% of participants went on to further STEM education, and the program was featured in Patch"
+          ],
+          "links": []
+        },
+        {
+          "title": "Data Structures and Algorithms Teaching Assistant",
+          "org": "",
+          "dates": "Aug 2024 – May 2025",
+          "bullets": [
+            "Mentored 30 students through weekly office hours and debugged 50+ project submissions"
+          ],
+          "links": []
+        }
+      ]
+    }
+  ],
+
+  "team_tech": {
+    "link": { "text": "SWE Illinois Team Tech", "url": "https://sites.swe.org/illinoisurbana-champaignuniversityof/team-tech/" },
+    "projects": [
+      { "id": "current", "title": "This year's project", "role": "Co-Director", "details": "Project details coming soon." },
+      { "id": "previous", "title": "Last year's project", "role": "Subteam Lead", "details": "Project details coming soon." }
+    ]
+  }
+}

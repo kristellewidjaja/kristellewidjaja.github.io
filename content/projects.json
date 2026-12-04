@@ -1,0 +1,90 @@
+{
+  "categories": ["AI & ML", "Web", "Research"],
+  "projects": [
+    {
+      "slug": "ready2intern",
+      "file": "ready2intern.py",
+      "title": "Ready2Intern",
+      "dates": "Oct 2025 – present",
+      "categories": ["AI & ML", "Web"],
+      "featured": true,
+      "summary": "Agent based platform that evaluates internship resumes with company specialist agents, cutting review time by 70%.",
+      "stack": ["Python", "Strands Agents SDK", "AWS Bedrock", "React", "FastAPI", "DynamoDB"],
+      "card_links": [
+        { "text": "repo", "url": "https://github.com/kristellewidjaja/ready2intern" }
+      ],
+      "links": [
+        { "text": "repo", "url": "https://github.com/kristellewidjaja/ready2intern" }
+      ],
+      "description": [
+        "A platform that evaluates resumes for internship applications using specialist agents for companies like Amazon, Meta, and Google. Each agent applies internship focused criteria including GPA analysis, project assessment, and alignment with company values.",
+        "Built on a distributed AWS architecture with Bedrock AgentCore, S3, and API Gateway, it reduces resume evaluation time by 70% compared with manual review."
+      ],
+      "screenshots": [],
+      "built": [
+        "Company specialist agents with the Strands Agents SDK on Bedrock AgentCore",
+        "FastAPI backend with S3 uploads, API Gateway, and DynamoDB persistence",
+        "React frontend for uploading resumes and reading structured feedback"
+      ],
+      "learned": [
+        "How to decompose evaluation into focused agents instead of one large prompt",
+        "Designing distributed AWS services for reliability and cost"
+      ]
+    },
+    {
+      "slug": "finguru",
+      "file": "finguru.py",
+      "title": "FinGuru",
+      "dates": "May 2023 – Jun 2025",
+      "categories": ["AI & ML", "Web"],
+      "featured": true,
+      "badge": "2nd Place, Congressional App Challenge 2024",
+      "summary": "Financial literacy app for teenagers and children with an AI-powered assistant answering questions about banking, credit, and saving from curated financial content.",
+      "stack": ["Python", "AWS", "OpenAI APIs", "Flutter", "ChromaDB"],
+      "card_links": [
+        { "text": "repo", "url": "https://github.com/kristellewidjaja/finguru_mobile" }
+      ],
+      "links": [
+        { "text": "repo", "url": "https://github.com/kristellewidjaja/finguru_mobile" },
+        { "text": "YouTube demo", "url": "https://www.youtube.com/watch?v=3WTeVQ2E7kM" },
+        { "text": "API repo", "url": "https://github.com/kristellewidjaja/finguru-api" },
+        { "text": "LangChain PR #8267", "url": "https://github.com/langchain-ai/langchain/pull/8267" },
+        { "text": "LangChain's first birthday article", "url": "https://www.langchain.com/blog/langchains-first-birthday" }
+      ],
+      "description": [
+        "We developed FinGuru, an innovative financial literacy app tailored for teenagers and children designed to engage users through interactive chat platforms. Featuring an AI-powered financial assistant, the app answers questions on topics like banking, credit, and saving by pulling from a curated database of financial content.",
+        "While building it, I found and fixed a bug in LangChain's Chroma vectorstore constructor. The fix was merged into the framework and recognized in LangChain's first anniversary article."
+      ],
+      "screenshots": [
+        { "file": "finguru-app.webp", "alt": "FinGuru financial literacy app with learning topics and chatbot screens" },
+        { "file": "finguru-certificate.webp", "alt": "Kristelle Widjaja's second-place certificate for FinGuru in the 2024 Congressional App Challenge" },
+        { "file": "finguru-award-ceremony.webp", "alt": "FinGuru team receiving second-place Congressional App Challenge certificates with Congressman Bill Foster" },
+        { "file": "finguru-presentation.webp", "alt": "FinGuru team beside their project presentation with Congressman Bill Foster" }
+      ],
+      "built": [
+        "Cross platform Flutter app for iOS and Android",
+        "Python API on AWS with a ChromaDB backed RAG chatbot",
+        "Upstream fix to LangChain's Chroma vectorstore (PR #8267)"
+      ],
+      "learned": [
+        "Shipping and supporting a real product for hundreds of users",
+        "Reading framework source closely enough to fix it upstream"
+      ]
+    },
+    {
+      "slug": "coming-soon",
+      "file": "next_project.py",
+      "title": "Next project",
+      "dates": "TBD",
+      "categories": ["Research"],
+      "summary": "Placeholder for the next project. Duplicate an entry in content/projects.json to fill this in.",
+      "stack": ["TBD"],
+      "card_links": [],
+      "links": [],
+      "description": ["Details coming soon."],
+      "screenshots": [],
+      "built": [],
+      "learned": []
+    }
+  ]
+}
